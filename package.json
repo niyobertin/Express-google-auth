@@ -4,8 +4,8 @@
   "description": "Google authentication project.",
   "main": "app.js",
   "scripts": {
-    "build": "tsc",
-    "start": "npm run build && nodemon dist/app.js"
+    "build": "node init && tsc",
+    "start": "node init && npm run build && nodemon dist/app.js"
   },
   "author": "",
   "license": "ISC",
